@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technology — image analysis, shape descriptors &amp; drift trending | Particle Analytx</title>
+<meta name="description" content="How the Particle Analytx image-analysis pipeline works: calibrated acquisition, standards-mapped size and shape descriptors, cross-technique AI/ML comparison and measurement-drift trending.">
+<link rel="canonical" href="https://particleanalytx.com/technology/index.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Particle Analytx">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Particle Analytx">
+<meta property="og:title" content="Technology — image analysis, shape descriptors &amp; drift trending | Particle Analytx">
+<meta property="og:description" content="How the Particle Analytx image-analysis pipeline works: calibrated acquisition, standards-mapped size and shape descriptors, cross-technique AI/ML comparison and measurement-drift trending.">
+<meta property="og:url" content="https://particleanalytx.com/technology/">
+<meta property="og:image" content="https://particleanalytx.com/assets/og-default.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Technology — image analysis, shape descriptors &amp; drift trending | Particle Analytx">
+<meta name="twitter:description" content="How the Particle Analytx image-analysis pipeline works: calibrated acquisition, standards-mapped size and shape descriptors, cross-technique AI/ML comparison and measurement-drift trending.">
+<meta name="twitter:image" content="https://particleanalytx.com/assets/og-default.png">
+<meta name="theme-color" content="#0B5345">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;900&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://particleanalytx.com/technology/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://particleanalytx.com/"},{"@type":"ListItem","position":2,"name":"Technology","item":"https://particleanalytx.com/technology/"}]},{"@type":"WebPage","@id":"https://particleanalytx.com/technology/#webpage","url":"https://particleanalytx.com/technology/","name":"Technology — image analysis, shape descriptors & drift trending | Particle Analytx","description":"How the Particle Analytx image-analysis pipeline works: calibrated acquisition, standards-mapped size and shape descriptors, cross-technique AI/ML comparison and measurement-drift trending.","isPartOf":{"@id":"https://particleanalytx.com/#website"},"breadcrumb":{"@id":"https://particleanalytx.com/technology/#breadcrumb"},"inLanguage":"en-US"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ════ HEADER ════ -->
+<header class="hdr hdr--dark">
+<div class="bar">
+<a class="logo" href="../index.html" aria-label="Particle Analytx home"><img src="../assets/logo-horizontal-reversed.svg" alt="Particle Analytx" width="1163" height="500"></a>
+<button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitenav">Menu</button>
+<ul class="nav" id="sitenav">
+<li><a href="#">Instruments</a>
+  <ul>
+    <li><a href="../product/envision-nta/index.html">Envision NTA</a></li>
+    <li><a href="../product/lumero-s1/index.html">Lumero S1</a></li>
+  </ul>
+</li>
+<li><a href="../product/particle-analytx-software/index.html">Software</a></li>
+<li><a href="../applications/index.html">Applications</a></li>
+<li><a href="../technology/index.html" aria-current="page">Technology</a></li>
+<li><a href="../about/index.html">About</a></li>
+<li><a class="btn btn--sm btn--primary" href="../contact/index.html">Request a demo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+</ul>
+</div>
+</header>
+
+<main id="main">
+
+<!-- ════ HERO ════ -->
+<section class="hero">
+<canvas class="field" aria-hidden="true"></canvas>
+<div class="above wrap" style="padding-top:clamp(48px,7vw,92px);padding-bottom:clamp(48px,7vw,92px)">
+<nav class="crumbs" style="color:var(--emerald-200)"><a href="../index.html" style="color:var(--emerald-200)">Home</a><span>/</span>Technology</nav>
+<div style="max-width:940px">
+<span class="eyebrow" style="color:var(--emerald-200)">Technology</span>
+<h1 class="display mt2" style="color:#fff">How Particle Analytx turns an image into a trusted measurement</h1>
+<p class="answer mt3" style="color:var(--emerald-200)">A calibrated image-analysis pipeline detects and measures individual particles against standards-mapped size and shape descriptors, then stores every result in a database so calibration, cross-technique correlation and long-term drift can all be examined over the life of the method.</p>
+</div>
+</div>
+<div class="stripe" aria-hidden="true"></div>
+</section>
+
+<!-- ════ PIPELINE ════ -->
+<section class="sect">
+<div class="wrap">
+<div class="narrow" data-reveal>
+<span class="eyebrow">The pipeline</span>
+<h2 class="h2 mt2">From acquisition to a stored result</h2>
+<p class="lead mute mt2">Every analysis follows the same defined path. Under an SOP, the analyst drives it in a few clicks; underneath, each stage is explicit, repeatable and recorded.</p>
+</div>
+<ol class="steps mt3" data-reveal="80">
+<li><div><h3 class="h3">01 &middot; Acquire or import</h3><p class="small mute mt1">Drive a microscope directly through the acquisition extension, or import existing images from an optical microscope, SEM, TEM, flow imaging or stored image files. The source instrument does not have to be ours.</p></div></li>
+<li><div><h3 class="h3">02 &middot; Calibrate to a known scale</h3><p class="small mute mt1">Map pixels to real-world units for the objective and magnification in use, so that every dimension is reported in microns rather than pixels. Calibration is tied to the image set it was measured with.</p></div></li>
+<li><div><h3 class="h3">03 &middot; Detect &amp; segment</h3><p class="small mute mt1">Image-analysis algorithms separate particles from the background and define the boundary of each object, handling uneven illumination and varied contrast across the field of view.</p></div></li>
+<li><div><h3 class="h3">04 &middot; Separate touching particles &amp; extract</h3><p class="small mute mt1">Agglomerates and touching objects are resolved into individual particles, and each is extracted as a discrete region ready to measure &mdash; the step that most affects how faithfully a count reflects the sample.</p></div></li>
+<li><div><h3 class="h3">05 &middot; Measure</h3><p class="small mute mt1">Compute size and shape descriptors for every particle, then assemble them into distributions &mdash; including D10/D50/D90 with number, surface or volume weighting.</p></div></li>
+<li><div><h3 class="h3">06 &middot; Store</h3><p class="small mute mt1">Write results, descriptors and the raw images behind them to the database as the record of what was measured, so any result can be traced, re-reported or trended later.</p></div></li>
+</ol>
+</div>
+</section>
+
+<!-- ════ SIZE & SHAPE DESCRIPTORS ════ -->
+<section class="sect--tight alt">
+<div class="wrap">
+<div class="narrow" data-reveal>
+<span class="eyebrow">Size &amp; shape descriptors</span>
+<h2 class="h2 mt2">Named descriptors, mapped to the standards</h2>
+<p class="lead mute mt2">The platform computes the recognised size and shape descriptors used across pharma and materials characterisation, with naming and definitions aligned with the relevant ISO and USP references.</p>
+</div>
+<div class="mt3" data-reveal="60" style="overflow-x:auto">
+<table class="spec">
+<thead><tr><th scope="col">Descriptor</th><th scope="col">What it measures</th><th scope="col">Aligned with</th></tr></thead>
+<tbody>
+<tr><th scope="row">Circle-equivalent (CE) diameter</th><td>Diameter of a circle with the same projected area as the particle.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Feret min / max</th><td>Smallest and largest caliper distances across the particle outline.</td><td>ISO 9276-6 &middot; USP &lt;776&gt;</td></tr>
+<tr><th scope="row">Martin&rsquo;s diameter</th><td>Chord that divides the projected area into two equal halves.</td><td>USP &lt;776&gt;</td></tr>
+<tr><th scope="row">Projected-area diameter</th><td>Size derived directly from the measured projected area.</td><td>ISO 9276-6 &middot; USP &lt;776&gt;</td></tr>
+<tr><th scope="row">Length / width</th><td>Major and minor dimensions of the fitted particle extent.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Aspect ratio</th><td>Ratio of width to length &mdash; how far a particle departs from square extent.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Circularity</th><td>How closely the outline approaches a perfect circle.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">High-sensitivity circularity</th><td>Circularity on a finer scale, to resolve small departures from round.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Convexity</th><td>Smoothness of the outline &mdash; perimeter against its convex hull.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Solidity</th><td>Projected area against the area of its convex hull.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Elongation</th><td>Degree to which a particle is stretched along one axis.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">Sphericity</th><td>Shape measure relating area and perimeter toward an ideal sphere.</td><td>ISO 9276-6</td></tr>
+<tr><th scope="row">D10 / D50 / D90</th><td>Percentile points of the size distribution (median at D50).</td><td>ISO 9276-1</td></tr>
+<tr><th scope="row">Number / surface / volume weighting</th><td>The basis on which a distribution is expressed and reported.</td><td>ISO 9276-1</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout mt3" data-reveal>
+<span class="eyebrow">Note</span>
+<p class="mt1">Descriptors are computed and named in alignment with ISO&nbsp;9276-6 (shape and morphology representation), ISO&nbsp;13322-1 / ISO&nbsp;13322-2 (static and dynamic image analysis) and USP&nbsp;&lt;776&gt; (optical microscopy). &ldquo;Aligned with&rdquo; describes the definitions the software follows; it is not a claim of certified conformance to any standard.</p>
+</div>
+</div>
+</section>
+
+<!-- ════ CALIBRATION & TRACEABILITY ════ -->
+<section class="sect">
+<div class="wrap">
+<div class="split" style="align-items:center">
+<div data-reveal>
+<span class="eyebrow">Calibration &amp; traceability</span>
+<h2 class="h2 mt2">Measurements you can trace back to a known length</h2>
+<p class="mt2">A shape descriptor is only as good as the scale behind it. Pixel-to-micron calibration is established for each objective and magnification against a certified stage micrometer, so reported dimensions trace back to a known, documented length.</p>
+<p class="mt2">Reference materials of characterised size and shape qualify the method end to end, and illumination checks confirm that contrast and exposure are within the range the analysis was validated for &mdash; before any sample is measured.</p>
+<ul class="mt2 small mute" style="line-height:1.9">
+<li>Pixel / magnification calibration against a certified stage micrometer</li>
+<li>Reference-material qualification of size and shape response</li>
+<li>Illumination and exposure checks at the start of a run</li>
+<li>Calibration bound to the images and results it produced</li>
+</ul>
+</div>
+<figure class="ph ph--tall" data-reveal="90">
+<span class="phi">Diagram</span>
+<p>Calibration &amp; traceability diagram: stage micrometer &rarr; pixel-to-micron scale factor per objective/magnification &rarr; reference-material qualification &rarr; calibrated measurement, with each link labelled.</p>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- ════ CROSS-TECHNIQUE AI/ML ════ -->
+<section class="sect--tight inv">
+<div class="wrap">
+<div class="split" style="align-items:center">
+<figure class="ph ph--tall" data-reveal="90">
+<span class="phi">Chart</span>
+<p>Cross-technique correlation plot: image-analysis size (e.g.&nbsp;CE diameter D50) on one axis against laser-diffraction D50 on the other, points per sample with a correlation line and labelled techniques.</p>
+</figure>
+<div data-reveal>
+<span class="eyebrow" style="color:var(--emerald-200)">Cross-technique AI/ML comparison</span>
+<h2 class="h2 mt2" style="color:#fff">Reconcile image analysis with every other method</h2>
+<p class="mt2 mute">No single technique sees a particle population the same way. Particle Analytx compares and correlates results not only within the platform but across techniques &mdash; image analysis alongside laser diffraction, sieving, SEM, TEM and sedimentation.</p>
+<p class="mt2 mute">AI/ML-assisted analysis lines these datasets up on a common footing, so a difference between methods becomes something you can see and explain rather than argue about. Biopharma teams value exactly this: orthogonal, complementary techniques that corroborate one another instead of a single number taken on trust.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ════ MEASUREMENT-DRIFT TRENDING ════ -->
+<section class="sect">
+<div class="wrap">
+<div class="split" style="align-items:center">
+<div data-reveal>
+<span class="eyebrow">Measurement-drift trending</span>
+<h2 class="h2 mt2">A database of record that remembers every measurement</h2>
+<p class="mt2">Because every result is written to one database, the method itself becomes something you can watch over time. Particle Analytx trends measurement variability across the entire operating life of a method &mdash; surfacing the gradual drift that quietly moves a result toward the edge of specification.</p>
+<p class="mt2">Rather than treating each run as an isolated event, the system holds the full history as the record of truth, so a slow shift in a measurand is visible as a trend long before it becomes an out-of-specification result.</p>
+<p class="mt2 mute">We are not aware of a commercial particle instrument that trends measurement variability across its whole operating life in this way.</p>
+</div>
+<figure class="ph ph--tall" data-reveal="90">
+<span class="phi">Chart</span>
+<p>Measurement-drift trend / control chart: one measurand (e.g.&nbsp;D50) plotted across months with mean line, upper and lower control limits and a visible gradual drift trend.</p>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- ════ COMPLEMENTARY TECHNIQUES ════ -->
+<section class="sect--tight alt">
+<div class="wrap">
+<div class="narrow" data-reveal>
+<span class="eyebrow">Complementary techniques</span>
+<h2 class="h2 mt2">Image analysis is part of a broader analytical toolkit</h2>
+<p class="lead mute mt2">The Particle Analytx software sits alongside dedicated instruments that extend your measurement capability into size ranges and techniques that microscopy alone cannot reach.</p>
+</div>
+<div class="grid g3 mt3" data-reveal="70">
+<article class="card">
+<h3 class="h3">Nanoparticle tracking analysis</h3>
+<p class="small mute mt1">The <a href="../product/envision-nta/index.html">Envision NTA</a> tracks individual nanoparticles (10&thinsp;nm&ndash;1&thinsp;&micro;m) in Brownian motion &mdash; calibration-free, ISO&nbsp;19430-compliant sizing that complements image analysis in the sub-micron range.</p>
+</article>
+<article class="card">
+<h3 class="h3">Dynamic light scattering</h3>
+<p class="small mute mt1">The <a href="../product/lumero-s1/index.html">Lumero S1</a> delivers intensity-weighted and volume-weighted distributions from 20&thinsp;nm to 4&thinsp;&micro;m &mdash; a fast, micro-volume technique for formulation screening and stability monitoring.</p>
+</article>
+<article class="card">
+<h3 class="h3">Optical image analysis</h3>
+<p class="small mute mt1"><a href="../product/particle-analytx-software/index.html">Particle Analytx Software</a> characterises size and shape from sub-micron to millimetres &mdash; instrument-agnostic, 21&nbsp;CFR Part&nbsp;11-ready, and the bridge that correlates all three techniques on a common footing.</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ════ STANDARDS ALIGNMENT ════ -->
+<section class="sect">
+<div class="wrap">
+<div class="narrow" data-reveal>
+<span class="eyebrow">Standards alignment</span>
+<h2 class="h2 mt2">Built around the standards your lab is held to</h2>
+<p class="lead mute mt2">The workflow is designed to support recognised particle-characterisation and data-integrity standards. Each is referenced for what it covers, not claimed as certified conformance.</p>
+</div>
+<div class="grid g3 mt3" data-reveal="70">
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">21 CFR Part 11</h3><p class="small mute mt1">Electronic records and signatures &mdash; audit trails, role-based access and ALCOA+ data integrity. The software is Part&nbsp;11-ready.</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">ISO 13322</h3><p class="small mute mt1">Image-analysis methods &mdash; ISO&nbsp;13322-1 for static and ISO&nbsp;13322-2 for dynamic image analysis.</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">ISO 19430</h3><p class="small mute mt1">Nanoparticle tracking analysis &mdash; the standard underlying the Envision NTA&rsquo;s calibration-free sizing methodology.</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">ISO 9276-1 / -6</h3><p class="small mute mt1">How a size distribution is represented (-1) and how shape and morphology are represented (-6).</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">USP &lt;429&gt; / &lt;776&gt;</h3><p class="small mute mt1">Light-diffraction measurement (&lt;429&gt;) and optical microscopy (&lt;776&gt;) for pharmaceutical particle sizing.</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">USP &lt;788&gt; / &lt;787&gt;</h3><p class="small mute mt1">Subvisible particles in injections (&lt;788&gt;) and in therapeutic protein injections (&lt;787&gt;).</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">ASTM E2834-12</h3><p class="small mute mt1">Standard test method for measuring particle size distribution by NTA &mdash; a second reference supporting the Envision NTA.</p></article>
+<article class="card"><span class="tick" aria-hidden="true"></span><h3 class="h3">Ph. Eur. 2.9.x</h3><p class="small mute mt1">Harmonised European Pharmacopoeia chapters 2.9.19, 2.9.31 and 2.9.37 for particle methods.</p></article>
+</div>
+<p class="small mute mt3 measure">Standards are listed for the areas they cover. The platform is designed to support and align with them; it does not assert certified conformance. For the full control set &mdash; validation, audit trails, e-signatures and data integrity &mdash; see <a href="../deployment/index.html">Deployment &amp; compliance</a>.</p>
+</div>
+</section>
+
+<!-- ════ CTA ════ -->
+<section class="sect--tight deep" style="padding-top:clamp(56px,7vw,104px);padding-bottom:clamp(56px,7vw,104px)">
+<div class="wrap split" style="align-items:center">
+<div data-reveal>
+<span class="eyebrow">Next step</span>
+<h2 class="h2 mt2">See the pipeline run on your particles.</h2>
+<p class="lead mute mt2 measure">Bring a set of images or a method you want to run, and we&rsquo;ll walk the whole pipeline end to end &mdash; calibration, measurement, cross-technique comparison and drift trending.</p>
+</div>
+<div data-reveal="90" class="btns" style="justify-content:flex-start">
+<a class="btn btn--lg btn--accent" href="../contact/index.html">Request a demo</a>
+<a class="btn btn--lg btn--ghost" href="https://outlook.office.com/bookwithme/user/b769dde00a7c4ff5a83d43aaf8f538e4@particleanalytx.com?anonymous&ismsaljsauthenabled&ep=plink" target="_blank" rel="noopener">Book a call<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- ════ FOOTER ════ -->
+<footer class="foot">
+<div class="stripe" aria-hidden="true"></div>
+<div class="wrap footcols">
+<div><h3>Instruments</h3><ul><li><a href="../product/envision-nta/index.html">Envision NTA</a></li><li><a href="../product/lumero-s1/index.html">Lumero S1</a></li></ul></div>
+<div><h3>Software</h3><ul><li><a href="../product/particle-analytx-software/index.html">Software overview</a></li><li><a href="../technology/index.html">Technology</a></li><li><a href="../applications/index.html">Applications</a></li><li><a href="../deployment/index.html">Deployment &amp; compliance</a></li></ul></div>
+<div><h3>Company</h3><ul><li><a href="../about/index.html">About</a></li><li><a href="../contact/index.html">Contact</a></li><li><a href="../contact/index.html">Request a demo</a></li><li><a href="../privacy/index.html">Privacy Policy</a></li><li><a href="../terms/index.html">Terms &amp; Conditions</a></li><li><button type="button" class="linkbtn" onclick="window.paxCookieSettings&amp;&amp;window.paxCookieSettings()">Cookie settings</button></li></ul></div>
+<div><h3>Contact</h3><ul style="gap:12px">
+<li><span class="contactline"><span class="ico i-phone" aria-hidden="true"></span>+1 (281) 210-9355</span></li>
+<li><a class="contactline" href="mailto:matt@particleanalytx.com"><span class="ico i-mail" aria-hidden="true"></span>matt@particleanalytx.com</a></li>
+<li><span class="contactline"><span class="ico i-globe" aria-hidden="true"></span>particleanalytx.com</span></li>
+</ul></div>
+</div>
+<div class="footbar"><div class="wrap">
+<div class="l">
+<span>&copy; 2026 Particle Analytx LLC</span>
+<div class="social"><a href="https://www.linkedin.com/company/particle-analytx" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C21.3 8.75 22 11.1 22 14.3V21h-4v-6c0-1.5-.55-2.5-1.9-2.5-1.15 0-1.83.77-2.13 1.52-.11.27-.14.64-.14 1.01V21h-4V9z"></path></svg></a></div>
+</div>
+<div class="r"><span class="mute">Instruments &amp; software for particle size analysis &middot; from nanometres to millimetres</span></div>
+</div></div>
+</footer>
+<script src="../consent-banner.js" data-privacy-url="../privacy/index.html" defer></script>
+<script src="../site.js" defer></script>
+<script src="../conversions.js" defer></script>
+</body>
+</html>
